@@ -1,0 +1,29 @@
+.bx_item_block_item_image,
+.bx_item_block_item_text{
+	display: none !important;
+}
+
+.bx_smart_searche .bx_item_block_item_info_wrap.wpic{
+	padding-left: 0;
+}
+
+.bx_smart_searche .bx_item_block_href_category_name, .bx_smart_searche .bx_item_block_item_name b, .bx_smart_searche .bx_item_block_item_simple_name b{
+	
+}
+
+
+.bx_smart_searche a.bx_item_block_element {
+    display: block;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 133%;
+    text-decoration: none;
+    padding: 8px 14px;
+    -webkit-transition: color 0.4s ease, background 0.4s ease;
+    -o-transition: color 0.4s ease, background 0.4s ease;
+    transition: color 0.4s ease, background 0.4s ease;
+}
+
+.mobile-search .bx_item_block_item_info_wrap.wpic{
+	padding-left: 0 !important;
+}

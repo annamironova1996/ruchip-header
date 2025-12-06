@@ -1,0 +1,33 @@
+<?$APPLICATION->IncludeComponent(
+	"arturgolubev:search.title",
+	"main_suggest_mobile",
+	Array(
+		"CATEGORY_0" => array("no"),
+		"CATEGORY_0_TITLE" => "",
+		"CATEGORY_0_iblock_1c_catalog" => array(),
+		"CATEGORY_0_iblock_aspro_scorp_content" => array("all"),
+		"CATEGORY_1" => array(),
+		"CATEGORY_1_TITLE" => GetMessage("S_CATALOG"),
+		"CATEGORY_1_iblock_aspro_scorp_catalog" => array("all"),
+		"CATEGORY_OTHERS_TITLE" => "",
+		"CHECK_DATES" => "Y",
+		"CONTAINER_ID" => "title-search",
+		"CONVERT_CURRENCY" => "N",
+		"INPUT_ID" => "title-search-input",
+		"NUM_CATEGORIES" => "1",
+		"ORDER" => "date",
+		"PAGE" => SITE_DIR."search/",
+		"PREVIEW_HEIGHT" => "25",
+		"PREVIEW_TRUNCATE_LEN" => "",
+		"PREVIEW_WIDTH" => "25",
+		"PRICE_CODE" => array(),
+		"PRICE_VAT_INCLUDE" => "Y",
+		"THEME_CLASS" => "red",
+		"SHOW_INPUT" => "Y",
+		"SHOW_OTHERS" => "Y",
+		"SHOW_PREVIEW" => "Y",
+		"TOP_COUNT" => "8",
+		"USE_LANGUAGE_GUESS" => "Y",
+		"INPUT_PLACEHOLDER" => "Поиск по партномеру среди 12 000 000 млн товаров"
+	)
+);?>
