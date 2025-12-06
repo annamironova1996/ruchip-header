@@ -11,8 +11,8 @@
         <link rel="stylesheet" href="./archive/css/notice.css" />
         <link rel="stylesheet" href="./archive/css/select2.min.css" />
         <link rel="stylesheet" href="./archive/css/slick.css" />
-        <link rel="stylesheet" href="./archive/css/styles.css" />
         <link rel="stylesheet" href="./archive/css/template_styles.css" />
+        <link rel="stylesheet" href="./archive/css/styles.css" />
 
         <script src="https://api-maps.yandex.ru/v3/?apikey=cf676914-d3d9-4d2f-bc7a-a61706dde8fd&lang=ru_RU"></script>
         <script src="./js/customization.js"></script>
@@ -169,14 +169,38 @@
                                     </li>
                                 </ul>
                             </nav>
-                            <ul class="header-phones">
-                                <li>
+                            <div class="header-phones">
+                                <div class="header-phones__item">
                                     <a href="tel:88123726842">+7 (812) 372-68-42</a>
-                                </li>
-                                <li>
-                                    <a href="tel:84956854898">+7 (495) 685-48-98</a>
-                                </li>
-                            </ul>
+                                    <div class="header-phones__modal">
+                                        <div class="header-phones__modal-row">
+                                            <p class="header-phones__modal-title">Телефон:</p>
+                                            <ul class="header-phones__modal-list">
+                                                <li>
+                                                    <a href="tel:88123726842">+7 (812) 372-68-42</a>
+                                                    <p>ежедневно, 9:00 – 21:00 МСК</p>
+                                                </li>
+                                                <li>
+                                                    <a href="tel:84956854898">+7 (495) 685-48-98</a>
+                                                    <p>ежедневно, 9:00 – 21:00 МСК</p>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="header-phones__modal-row">
+                                            <p class="header-phones__modal-title">Электронная почта:</p>
+                                            <ul class="header-phones__modal-list">
+                                                <li>
+                                                    <a href="mailto:sales@ruchips.ru">sales@ruchips.ru</a>
+                                                    <p>все, что связано с заказами</p>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="header-phones__item">
+                                    <a href="mailto:sales@ruchips.ru">sales@ruchips.ru</a>
+                                </div>
+                            </div>
                         </div>
                         <div class="header-bottom">
                             <div class="header-catalog">
@@ -1371,6 +1395,7 @@
             </div>
         </footer>
         <div class="background"></div>
+        <script src="./archive/js/jquery.min.js"></script>
         <script src="./archive/js/app.js"></script>
         <script src="./archive/js/app.min.js"></script>
         <script src="./archive/js/custom.js"></script>
